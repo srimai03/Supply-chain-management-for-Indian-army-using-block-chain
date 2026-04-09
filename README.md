@@ -1,0 +1,2 @@
+# Supply-chain-management-for-Indian-army-using-block-chain
+The Indian Army is adopting blockchain technology to modernize its logistics systems, enabling secure, transparent, and tamper-proof tracking of supplies from vendors to frontline units. By using a decentralized ledger, every transaction whether related to ammunition, equipment, or food can be recorded in an immutable and verifiable manner

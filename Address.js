@@ -1,0 +1,2 @@
+const address="0x95D3136750aFC7B4E3498d96a0114b15597D16A6"
+export default address;
